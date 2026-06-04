@@ -1,0 +1,6 @@
+Menu'
+Algoritmo per generare stanze di diverso tipo 
+Algoritmo per posizionare le stanze collegate una all'altra
+Lista di nemici con relative HP e DPA
+Algoritmo per generare nemici in alcune delle stanze
+Algoritmo per spostare l'utente da una stanza all'altra  
